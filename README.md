@@ -1,21 +1,24 @@
 <div align="center">
 
-<!---->
-
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+rawannrakha+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
-
-<br/>
-
-<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=22&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+Rawan+Rakha+%F0%9F%91%8B;Computer+Science+Student;UI%2FUX+Designer;Problem+Solver+%26+Curious+Learner" width="100%" alt="Animated introduction" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=rawannrakha&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
+<a href="https://github.com/rawannrakha">
+<img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://codeforces.com/profile/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/Codeforces-07050C?style=for-the-badge&logo=codeforces&logoColor=white" />
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-C59BFF?style=for-the-badge&logo=linkedin&logoColor=07050C" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=rawannrakha&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" />
 
 </div>
 
@@ -23,260 +26,24 @@
 
 ## 01. whoami
 
-```typescript
-const Rawan Rakha = {
-  github: "@rawannrakha",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
-  interests: [
-    "Consumer Technology",
-    "AI & Creative Technology",
-    "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
-  ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
-  philosophy: "Make useful things, then make them fun and fundable."
+```cpp
+#include <iostream>
+#include <vector>
+using namespace std;
+
+struct Rawan {
+    string name = "Rawan Rakha";
+    string university = "Mansoura University";
+    string major = "Computer Science";
+    string role = "CS Student & UI/UX Designer";
+
+    vector<string> interests = {
+        "Software Engineering",
+        "Problem Solving",
+        "UI/UX Design",
+        "Algorithms & Data Structures",
+        "Space Technology"
+    };
+
+    string mindset = "Curious, creative, always learning.";
 };
-```
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-> nobody owns a fox.
-
----
-
-## 02. tech & tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
-<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
-<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-
-<br/><br/>
-
-<em>✏️ The tools you reach for, in a sentence.</em>
-
-</div>
-
----
-
-## 03. things i've built
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### claude-cursor-tips-for-creatives
-
-<em>✏️ Say this in your own words.</em>
-
-No terminal required.
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/rawannrakha?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### token-slayer
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/rawannrakha?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### qonnek
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<a href="https://github.com/rawannrakha?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### STTH-buildathon
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<a href="https://github.com/rawannrakha?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
-
-<br/>
-
-**willow**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/rawannrakha?tab=repositories)
-
-**Wal-site**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/rawannrakha?tab=repositories)
-
-</details>
-
----
-
-## 04. currently building
-
-<div align="center">
-
-### YAPPA
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
-
-<br/><br/>
-
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
-</a>
-
-</div>
-
----
-
-## 05. github activity
-
-<div align="center">
-
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rawannrakha"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=rawannrakha&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stats?username=rawannrakha&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
-</picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=rawannrakha&theme=github-dark&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stack?username=rawannrakha&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
-</picture>
-
-<br/><br/>
-
-<h3>MEWTU CONTRIBUTION TRAIL</h3>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=rawannrakha&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rawannrakha&theme=github-dark&mode=dark" />
-  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=rawannrakha&theme=github-dark&mode=dark" width="100%" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rawannrakha&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
-  <img src="https://streak-stats.demolab.com?user=rawannrakha&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
-</picture>
-
-</div>
-
----
-
-## 06. beyond github
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<div align="center">
-
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
-</a>
-<a href="https://junohauz.xyz">
-<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
-</a>
-<a href="https://luma.com/user/mews">
-<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## 07. let's make something useful
-
-<em>✏️ Say this in your own words.</em>
-<em>✏️ Say this in your own words.</em>
-
-<br/>
-
-<!---->
-
-<br/>
-
-<a href="https://github.com/rawannrakha">GitHub</a> · <a href="https://x.com/your-handle">X</a>
-
-<br/><br/>
-
-<em>✏️ Say this in your own words.</em>
-
-<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
-
-</div>
-
-<p align="center"><sub>Rawan Rakha · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rawannrakha">GitSkins</a></sub></p>
