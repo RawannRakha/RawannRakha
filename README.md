@@ -1,19 +1,61 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hi, I am Rawan Rakha, UI/UX designer and computer science student" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=header&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="" />
 
-<a href="https://github.com/rawannrakha"><img src="assets/github.svg" width="30%" alt="GitHub" /></a>
-<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="assets/codeforces.svg" width="30%" alt="Codeforces" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="assets/linkedin.svg" width="30%" alt="LinkedIn" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha" width="100%" alt="Hi, I am Rawan Rakha" />
 
-<img src="assets/about.svg" width="100%" alt="About me: Rawan Rakha, UI/UX designer, computer science student" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2500&pause=1000&color=A66CCD&center=true&vCenter=true&repeat=false&width=800&height=40&lines=UI%2FUX+Designer+%7C+CS+Student" width="100%" alt="UI/UX Designer | CS Student" />
 
-<img src="assets/tools.svg" width="100%" alt="Tech and tools: C++, C#, Assembly 8086, Visual Studio, CLion, Git, Notion" />
+<a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GitHub-07050C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-5B2A86?style=for-the-badge" alt="LinkedIn" /></a>
 
-<img src="assets/solving.svg" width="100%" alt="Problem solving: ECPC Contestant 2026, Codeforces" />
+</div>
 
-<img src="assets/activity.svg" width="100%" alt="GitHub activity" />
+---
 
-<img src="https://streak-stats.demolab.com?user=rawannrakha&background=0D0717&border=C59BFF&ring=C59BFF&fire=A66CCD&currStreakNum=E8D7FF&sideNums=E8D7FF&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="80%" alt="GitHub contribution streak" />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=About+Me" width="100%" alt="About Me" />
+
+**I am Rawan Rakha, a UI/UX Designer and Computer Science Student.**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=Tech+and+Tools" width="100%" alt="Tech and Tools" />
+
+<img src="https://skillicons.dev/icons?i=cpp,cs,visualstudio,clion,git,github,notion&theme=dark" alt="C++, C#, Visual Studio, CLion, Git, GitHub, Notion" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Assembly_8086-5B2A86?style=for-the-badge" alt="Assembly 8086" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=Problem+Solving" width="100%" alt="Problem Solving" />
+
+<img src="https://img.shields.io/badge/ECPC_Contestant_2026-C59BFF?style=for-the-badge" alt="ECPC Contestant 2026" />
+
+<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=GitHub+Activity" width="100%" alt="GitHub Activity" />
+
+<img src="https://streak-stats.demolab.com?user=rawannrakha&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="" />
 
 </div>
