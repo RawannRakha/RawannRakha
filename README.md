@@ -1,214 +1,89 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:180D24,50:54346D,100:B78BD4&height=160&section=header&text=Rawan%20Rakha&fontSize=48&fontColor=F5E8FF&fontAlignY=40&desc=UI%2FUX%20Designer%20%7C%20Computer%20Science%20Student&descSize=15&descAlignY=65&animation=fadeIn" width="100%"/>
+
+<img src="assets/header.svg" width="100%" alt="Rawan Rakha, problem solver and ACPC contestant" />
+
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=600&size=19&pause=1200&color=CDA9E8&center=true&vCenter=true&width=700&lines=Problem+Solver+%26+Curious+Learner+%E2%9C%A8;Dream+%E2%80%A2+Code+%E2%80%A2+Design;Always+Learning%2C+Always+Exploring" />
-<br/><br/>
-<pre>
-      /\_/\
-     ( o.o )  ✦
-      > ^ <
-    /|     |\
-   (_|     |_)
-     PIXEL CAT
-</pre>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=A66CCD&center=true&vCenter=true&width=700&height=50&lines=Hi!+I'm+Rawan;C%2B%2B+%7C+C%23+%7C+Assembly;ACPC+Contestant" alt="Hi, I'm Rawan. C++, C#, Assembly. ACPC contestant." />
+
 <br/>
-<a href="https://github.com/rawannrakha">
-<img src="https://img.shields.io/badge/GitHub-241633?style=for-the-badge&logo=github&logoColor=EAD8FF"/>
-</a>
-<a href="https://codeforces.com/profile/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/Codeforces-54346D?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-9B70B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=rawannrakha&label=PROFILE+VISITORS&color=9B70B5&style=flat-square"/>
+
+<a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GITHUB-5B2A86?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/CODEFORCES-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+
 </div>
----
-## ✦ 01. about me
-```cpp
-struct Rawan {
-    string name = "Rawan Rakha";
-    string major = "Computer Science";
-    string university = "Mansoura University";
-    string role = "UI/UX Designer";
-    string personality =
-        "Problem Solver & Curious Learner";
-    vector<string> interests = {
-        "Software Development",
-        "UI/UX Design",
-        "Problem Solving",
-        "Space Technology",
-        "Creative Thinking"
-    };
+
+<br/>
+
+<img src="assets/about.svg" width="100%" alt="About me" />
+
+struct RawanRakha {
+    string focus        = "Problem Solving";
+    string competitions = "ACPC Contestant";
+    vector<string> languages = {"C++", "C#", "Assembly"};
+    vector<string> tools     = {"Visual Studio", "CLion", "Git", "Notion"};
 };
 
-Hi! I’m Rawan 👋
-
-I’m a Computer Science student at Mansoura University and a UI/UX Designer who enjoys exploring the world of technology and creativity.
-
-I love solving problems, learning how software works, and transforming ideas into meaningful digital experiences.
-
-I’m always curious about new technologies, experimenting with ideas, and improving my technical and creative skills.
-
-Curiosity drives me, and continuous learning moves me forward. ✨
-
-⸻
-
-✦ 02. technology & skills
+<img src="assets/tools.svg" width="100%" alt="Tech and tools" />
 
 <div align="center">
 
-Programming Languages
+<img src="https://skillicons.dev/icons?i=cpp,cs,visualstudio,clion,git,github,notion&theme=dark" alt="C++, C#, Visual Studio, CLion, Git, GitHub, Notion" />
 
-<img src="https://skillicons.dev/icons?i=cpp,cs,python&theme=dark" />
-<img src="https://img.shields.io/badge/8086_Assembly-54346D?style=for-the-badge&logoColor=white"/>
+<br/><br/>
 
-Design
+<img src="https://img.shields.io/badge/ASSEMBLY-5B2A86?style=for-the-badge" alt="Assembly" />
 
-<img src="https://skillicons.dev/icons?i=figma&theme=dark"/>
-
-Development Tools
-
-<img src="https://skillicons.dev/icons?i=visualstudio,git,github&theme=dark"/>
-
-Productivity & Organization
-
-<img src="https://skillicons.dev/icons?i=notion&theme=dark"/>
-<img src="https://img.shields.io/badge/Data_Structures-54346D?style=flat-square"/>
-<img src="https://img.shields.io/badge/Algorithms-76518F?style=flat-square"/>
-<img src="https://img.shields.io/badge/Problem_Solving-AE85C9?style=flat-square"/>
-<img src="https://img.shields.io/badge/UI%2FUX_Design-54346D?style=flat-square"/>
 </div>
 
-⸻
+<br/>
 
-✦ 03. things i’m interested in
+<img src="assets/solving.svg" width="100%" alt="Problem solving" />
 
 <div align="center">
 
-✦	Area	What I enjoy
-💻	Software Engineering	Building useful software
-🎨	UI/UX Design	Creating meaningful experiences
-🧩	Problem Solving	Logical thinking & algorithms
-🚀	Space Technology	Exploring science through technology
-🧠	AI & Machine Learning	Discovering new possibilities
+I enjoy breaking hard problems into small, clean solutions.
+
+<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/MY_CODEFORCES-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="My Codeforces profile" /></a>
+<img src="https://img.shields.io/badge/ACPC-CONTESTANT-C59BFF?style=for-the-badge&labelColor=0D0717" alt="ACPC contestant" />
 
 </div>
 
-⸻
+<br/>
 
-✦ 04. competitive programming
-
-<div align="center">
-<img src="https://img.shields.io/badge/ACPC-Contestant-54346D?style=for-the-badge&logoColor=white"/>
-<a href="https://codeforces.com/profile/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/Codeforces-My_Profile-9B70B5?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-</div>
-
-I enjoy algorithmic challenges and competitive programming as a way to strengthen my problem-solving skills and logical thinking.
-
-⸻
-
-✦ 05. projects & creations
+<img src="assets/projects.svg" width="100%" alt="Projects" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🚀 Space Radar Defense
+👾 Project One
 
-An 8086 Assembly military radar defense game.
+Short description.
 
-Detect and intercept incoming targets while managing limited lives.
-
-Tech: Assembly, TASM, DOSBox.
+View repo
 
 </td>
 <td width="50%" valign="top">
 
-🧩 Project Hub
+👾 Project Two
 
-A student project-matching platform that connects students with teammates based on their skills and project requirements.
+Short description.
 
-Focus: System Analysis, Design & UI/UX.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-⚽ KashKool RTS
-
-Contributed to UI/UX and end-to-end user flows for a sports operations management platform.
-
-Focus: User Flows, Finance & Operations.
-
-</td>
-<td width="50%" valign="top">
-
-💻 Academic Projects
-
-Exploring different Computer Science concepts through university projects and hands-on programming.
-
-Focus: Programming & Problem Solving.
+View repo
 
 </td>
 </tr>
 </table>
 
-⸻
-
-✦ 06. currently exploring
-
-* Deepening my Software Engineering knowledge.
-* Improving my Data Structures & Algorithms skills.
-* Exploring Web Development.
-* Growing as a UI/UX Designer.
-* Learning Machine Learning fundamentals.
-* Exploring the connection between Computer Science and Space Technology.
-
-⸻
-
-✦ 07. beyond the screen
-
-I enjoy astronomy, discovering how the universe works, exploring creative ideas, and learning things outside my comfort zone.
-
-I believe technology is not just about writing code; it’s also about creativity, curiosity, and solving real problems.
-
-I love teamwork, exchanging ideas, and being part of communities where people learn and grow together.
-
-⸻
-
-✦ 08. let’s connect!
+<img src="assets/activity.svg" width="100%" alt="GitHub activity" />
 
 <div align="center">
 
-Always happy to connect with curious minds, exchange ideas, learn together, and collaborate on interesting projects.
-
-<a href="https://github.com/rawannrakha">
-<img src="https://img.shields.io/badge/GitHub-241633?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://codeforces.com/profile/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/Codeforces-54346D?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-9B70B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-✧ No risk, no growth. ✧
-
-<pre>
-    /\_/\
-   ( o.o )  ♡
-    > ^ <
- 
-  DREAM  ✦  CODE  ✦  GROW
-</pre>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:180D24,50:54346D,100:B78BD4&height=120&section=footer" width="100%"/>
-
-Made with curiosity, creativity & a little bit of magic ✨
+<img src="https://streak-stats.demolab.com?user=rawannrakha&hide_border=false&border=C59BFF&background=0D0717&ring=C59BFF&fire=A66CCD&currStreakNum=E8D7FF&sideNums=E8D7FF&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="80%" alt="GitHub contribution streak" />
 
 </div>
-```
+
+<br/>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
