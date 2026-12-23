@@ -4,8 +4,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha;UI%2FUX+Designer;Computer+Science+Student;Problem+Solver" width="100%" alt="Hi, I am Rawan Rakha. UI/UX Designer, Computer Science Student, Problem Solver." />
 
 <a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GitHub-07050C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-5B2A86?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://codeforces.com/profile/Rawanrakhaa15"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://www.linkedin.com/in/rawanrakha?utm_source=share_via&utm_content=profile&utm_medium=member_ios"><img src="https://img.shields.io/badge/LinkedIn-5B2A86?style=for-the-badge" alt="LinkedIn" /></a>
 
 </div>
 
@@ -41,7 +41,7 @@
 
 <img src="https://img.shields.io/badge/ECPC_Contestant_2026-C59BFF?style=for-the-badge" alt="ECPC Contestant 2026" />
 
-<a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://codeforces.com/profile/Rawanrakhaa15"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 
 </div>
 
