@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="cat.svg" width="100%" alt="Purple pixel cat with stars" />
-
+<img src="catt.svg" width="100%" alt="Starry night with a pixel cat and laptop" />
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha;UI%2FUX+Designer;Computer+Science+Student;Problem+Solver" width="100%" alt="Hi, I am Rawan Rakha. UI/UX Designer, Computer Science Student, Problem Solver." />
 
 <a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GitHub-07050C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
