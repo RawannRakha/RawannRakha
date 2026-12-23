@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=header&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="" />
+<img src="cat.svg" width="100%" alt="Purple pixel cat with stars" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha" width="100%" alt="Hi, I am Rawan Rakha" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2500&pause=1000&color=A66CCD&center=true&vCenter=true&repeat=false&width=800&height=40&lines=UI%2FUX+Designer+%7C+CS+Student" width="100%" alt="UI/UX Designer | CS Student" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha;UI%2FUX+Designer;Computer+Science+Student;Problem+Solver" width="100%" alt="Hi, I am Rawan Rakha. UI/UX Designer, Computer Science Student, Problem Solver." />
 
 <a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GitHub-07050C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://codeforces.com/profile/YOUR_HANDLE"><img src="https://img.shields.io/badge/Codeforces-A66CCD?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
@@ -55,6 +53,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=GitHub+Activity" width="100%" alt="GitHub Activity" />
 
 <img src="https://streak-stats.demolab.com?user=rawannrakha&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/A66CCD/rawannrakha" width="100%" alt="GitHub contributions over the last year" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="" />
 
