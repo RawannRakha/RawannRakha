@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="magic.svg" width="100%" alt="Neon castle with my own cat crest" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:0D0618,50:5B2A86,100:B44CFF&animation=twinkling" width="100%" alt="" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha;UI%2FUX+Designer;Computer+Science+Student;Problem+Solver" width="100%" alt="Hi, I am Rawan Rakha. UI/UX Designer, Computer Science Student, Problem Solver." />
 
@@ -10,7 +10,7 @@
 
 </div>
 
-<img src="star.svg" width="100%" alt="A star travelling across a galaxy" />
+---
 
 <div align="center">
 
@@ -20,17 +20,21 @@
 
 </div>
 
-<img src="star.svg" width="100%" alt="A star travelling across a galaxy" />
+---
 
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=Tech+and+Tools" width="100%" alt="Tech and Tools" />
 
-<img src="https://img.shields.io/badge/C%2B%2B-8A2BE2?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C%2B%2B" /> <img src="https://img.shields.io/badge/C%23-8A2BE2?style=for-the-badge" alt="C%23" /> <img src="https://img.shields.io/badge/Assembly_8086-8A2BE2?style=for-the-badge" alt="Assembly_8086" /> <img src="https://img.shields.io/badge/Visual_Studio-8A2BE2?style=for-the-badge" alt="Visual_Studio" /> <img src="https://img.shields.io/badge/CLion-8A2BE2?style=for-the-badge&logo=clion&logoColor=white" alt="CLion" /> <img src="https://img.shields.io/badge/Git-8A2BE2?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/Notion-8A2BE2?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+<img src="https://skillicons.dev/icons?i=cpp,cs,visualstudio,clion,git,github,notion&theme=dark" alt="C++, C#, Visual Studio, CLion, Git, GitHub, Notion" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Assembly_8086-8A2BE2?style=for-the-badge" alt="Assembly 8086" />
 
 </div>
 
-<img src="star.svg" width="100%" alt="A star travelling across a galaxy" />
+---
 
 <div align="center">
 
@@ -42,7 +46,7 @@
 
 </div>
 
-<img src="star.svg" width="100%" alt="A star travelling across a galaxy" />
+---
 
 <div align="center">
 
@@ -54,6 +58,27 @@
 
 <img src="https://ghchart.rshah.org/A66CCD/rawannrakha" width="100%" alt="GitHub contributions over the last year" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="" />
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rawannrakha&bg_color=0D0618&color=C59BFF&line=B44CFF&point=FFE08A&area=true&area_color=8A2BE2&hide_border=true" width="100%" alt="Activity graph for the last month" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rawannrakha&theme=tokyonight" width="100%" alt="Profile summary" />
 
 </div>
+
+<div align="center">
+
+### ﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾
+
+<sub>سورة طه - ١١٤</sub>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0D0618,50:5B2A86,100:B44CFF&animation=twinkling" width="100%" alt="" />
+
+</div>
+
