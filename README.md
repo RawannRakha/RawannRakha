@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:0D0618,50:5B2A86,100:B44CFF&animation=twinkling" width="100%" alt="" />
 
+<img src="eyes.gif" width="70%" alt="Glowing purple cat eyes" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I+am+Rawan+Rakha;UI%2FUX+Designer;Computer+Science+Student;Problem+Solver" width="100%" alt="Hi, I am Rawan Rakha. UI/UX Designer, Computer Science Student, Problem Solver." />
 
 <a href="https://github.com/rawannrakha"><img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -13,6 +15,8 @@
 ---
 
 <div align="center">
+
+<img src="unicorn.gif" width="180" alt="Floating unicorn cat" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2500&pause=1000&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=About+Me" width="100%" alt="About Me" />
 
@@ -31,6 +35,20 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Assembly_8086-8A2BE2?style=for-the-badge" alt="Assembly 8086" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&color=C59BFF&center=true&vCenter=true&repeat=false&width=800&height=60&lines=Design+Corner" width="100%" alt="Design Corner" />
+
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" />
+
+<br/><br/>
+
+<a href="https://www.figma.com/@YOUR_FIGMA"><img src="https://img.shields.io/badge/MY_FIGMA-8A2BE2?style=for-the-badge&logo=figma&logoColor=white" alt="My Figma" /></a>
 
 </div>
 
@@ -71,8 +89,16 @@
 <div align="center">
 
 ### ﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾
-
 <sub>سورة طه - ١١٤</sub>
+
+### ﴿ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ﴾
+<sub>سورة طه - ٢٥، ٢٦</sub>
+
+### ﴿ يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ ﴾
+<sub>سورة المجادلة - من الآية ١١</sub>
+
+### ﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾
+<sub>سورة الشرح - ٥</sub>
 
 </div>
 
